@@ -81,3 +81,11 @@ Connect the deployment wallet in MetaMask on Ethereum Sepolia.
 ## Demo video
 
 `Assignment-3-Demo.mp4` (submitted separately).
+
+
+## Contract Creation Transactions
+
+- [MockUSDC Deployment](https://sepolia.etherscan.io/tx/0xf3d540725ce7f26bb5c4fad4603e5e96e7ba64393f65eeb04d389064cd866963)
+- [LandToken Deployment](https://sepolia.etherscan.io/tx/0x7986a8bb1601f6b3d93f3066492ee2d49edcae1f69d3c0b1dd67b1cc1d1ba454)
+- [LandPool Deployment](https://sepolia.etherscan.io/tx/0x4317f4bddfb82f239c92682eefb05ff955af3d2f7ab3d3724bb826b61226c200)
+
